@@ -1,0 +1,21 @@
+# 依赖
+node_modules/
+# 备份目录（旧方案/测试残留）
+bak/
+# 日志
+*.log
+*.out.log
+*.err.log
+# 文件数据库数据目录
+data/
+# 系统/编辑器
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# 配音生成目录（按作品静态缓存）
+static/tts/
+
+# 录制视频/封面（按作品生成）
+static/video/

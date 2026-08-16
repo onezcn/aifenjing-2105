@@ -1,0 +1,68 @@
+{
+  "timelines": [
+    {
+      "role": "c2013",
+      "text": "各位大侠，门派推出功德贷，行侠仗义也能分期。",
+      "emotion": "laugh"
+    },
+    {
+      "role": "c2014",
+      "text": "啥？我救人一命还得还贷款？",
+      "emotion": "shock"
+    },
+    {
+      "role": "c1998",
+      "text": "据江湖热搜榜，利息按日算，逾期上征信。",
+      "emotion": "normal"
+    },
+    {
+      "role": "c1993",
+      "text": "那我昨天扶老奶奶过马路，算首付吗？",
+      "emotion": "normal"
+    },
+    {
+      "role": "c2013",
+      "text": "算！但首付不够，建议拉三个同门一起贷。",
+      "emotion": "laugh"
+    },
+    {
+      "role": "c1999",
+      "text": "噼里啪啦……你这功德贷年化利率三百八，比高利贷还黑！",
+      "emotion": "angry"
+    },
+    {
+      "role": "c2042",
+      "text": "听说还不上功德，下辈子投胎当社畜。",
+      "emotion": "shock"
+    },
+    {
+      "role": "c2014",
+      "text": "我现在就去把昨天救的人打一顿，功德退货！",
+      "emotion": "angry"
+    },
+    {
+      "role": "c1998",
+      "text": "晚了，退货要收百分之二十功德折损费。",
+      "emotion": "sweat"
+    },
+    {
+      "role": "c1993",
+      "text": "老板，那我躺平不侠义了，是不是就不用还？",
+      "emotion": "normal"
+    },
+    {
+      "role": "c2013",
+      "text": "不侠义扣绩效，功德负资产，倒欠门派。",
+      "emotion": "laugh"
+    },
+    {
+      "role": "c2039",
+      "text": "阿弥陀佛，原来极乐世界的门票，也是按揭的。",
+      "emotion": "normal"
+    }
+  ],
+  "info": {
+    "tts": []
+  },
+  "volume": 0.2
+}

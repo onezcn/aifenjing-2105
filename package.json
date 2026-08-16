@@ -1,0 +1,33 @@
+{
+  "name": "aifenjing-ai-drama",
+  "version": "1.0.0",
+  "description": "AI 漫剧短视频生成器：输入一句话主题，基于创作模板生成带运镜、音画卡点、可直接发布的漫剧短视频成片",
+  "main": "server.js",
+  "scripts": {
+    "test": "node --check server.js",
+    "start": "node server.js"
+  },
+  "keywords": [
+    "ai",
+    "video",
+    "manhua",
+    "drama",
+    "tts",
+    "short-video",
+    "生成器"
+  ],
+  "author": "沧州佳蓝网络科技有限公司",
+  "license": "MIT",
+  "type": "module",
+  "dependencies": {
+    "@php-wasm/node": "^3.1.49",
+    "@php-wasm/universal": "^3.1.49",
+    "@seald-io/nedb": "^4.1.2",
+    "msedge-tts": "^2.0.7",
+    "ws": "^8.21.3"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/onezcn/aifenjing-2105"
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "success": true,
+  "rootId": "BE1D4974-3E7C-EE26-6DC1-1034D2C43C7F",
+  "config": {
+    "_id": "BE1D4974-3E7C-EE26-6DC1-1034D2C43C7F",
+    "name": "佳蓝AI",
+    "token": "root",
+    "userid": 2,
+    "items": [],
+    "showHero": false,
+    "showNickname": false,
+    "showUserHead": false,
+    "showMap": false,
+    "locked": false,
+    "guest_mode": "",
+    "back_game": "none",
+    "assets": [],
+    "scene": ""
+  },
+  "game": {
+    "name": "佳蓝AI",
+    "scene": {
+      "image": "/static/images/map.jpeg"
+    },
+    "items": [
+      {
+        "type": "button",
+        "name": "生成视频",
+        "block": "bottomRight",
+        "bg": 1,
+        "size": 90,
+        "gap": 10,
+        "token": "invoke",
+        "params": {
+          "name": "builder",
+          "params": {
+              "api": "start"
+          }
+        }
+      }
+    ]
+  },
+  "mode": "game",
+  "params": [],
+  "userid": 0,
+  "grade": "master",
+  "user": {
+    "nickname": "游客",
+    "credit": null
+  },
+  "times": {
+    "animations": 1786817082
+  },
+  "no_save_hero_pos": true
+}

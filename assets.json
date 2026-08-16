@@ -1,0 +1,423 @@
+[
+  {
+    "nodeId": "c2013",
+    "id": "A9113010-5410-40E8-5CCE-A11C377AFD18",
+    "assetId": "A9113010-5410-40E8-5CCE-A11C377AFD18",
+    "mountTarget": "main",
+    "attrs": {
+      "x": 2624,
+      "y": 2304,
+      "rotation": 0,
+      "scaleX": -0.2,
+      "scaleY": 0.2,
+      "alpha": 1,
+      "visible": true,
+      "filpX": true,
+      "filpY": false,
+      "flipX": true,
+      "flipY": false
+    },
+    "privateAttrs": {
+      "nickname": "老板",
+      "showNickname": true,
+      "dataType": "asset",
+      "dataId": "A9113010-5410-40E8-5CCE-A11C377AFD18",
+      "in_list": false,
+      "icon": "/static/roles/2c5121f90e04602bfefdf682dae2a984.128.jpg",
+      "sceneDeployRatio": {
+        "x": 0.052083333333333336,
+        "y": 0.15698587127158556
+      },
+      "myevents": [
+        {
+          "label": "老板",
+          "params": {
+            "gameId": "62EF0AF0-261D-7EC8-02F0-CA83721F5F6F"
+          }
+        }
+      ],
+      "npc": {
+        "avatar": "/static/roles/f065270ddae5ca86c1db9c99454dcb66.webp",
+        "scale": 0.6,
+        "offset": [
+          1,
+          0
+        ],
+        "feetOverlap": 60
+      },
+      "welcome": "天机阁控股大掌门。擅长对齐颗粒度与福报分发，致力于用画大饼技术压榨门派牛马。",
+      "monologues": [
+        "下周的颗粒度对齐一下？",
+        "年轻人，福报是福气，懂吗？",
+        "年底给你个大红包（画饼中）"
+      ]
+    },
+    "meta": {
+      "type": "character",
+      "subtype": "",
+      "mountTarget": "main",
+      "createdAt": 1782888427819,
+      "updatedAt": 1786840087382
+    }
+  },
+  {
+    "nodeId": "c2014",
+    "id": "3555F398-26D6-9D03-6061-A28F54DC73A4",
+    "assetId": "3555F398-26D6-9D03-6061-A28F54DC73A4",
+    "mountTarget": "main",
+    "attrs": {
+      "x": 2880,
+      "y": 2272,
+      "rotation": 0,
+      "scaleX": 0.2,
+      "scaleY": 0.2,
+      "alpha": 1,
+      "visible": true,
+      "filpX": false,
+      "filpY": false,
+      "flipX": false,
+      "flipY": false
+    },
+    "privateAttrs": {
+      "nickname": "张屠夫",
+      "showNickname": true,
+      "dataType": "asset",
+      "dataId": "3555F398-26D6-9D03-6061-A28F54DC73A4",
+      "in_list": false,
+      "icon": "/static/roles/2c5121f90e04602bfefdf682dae2a984.128.jpg",
+      "sceneDeployRatio": {
+        "x": 0.052083333333333336,
+        "y": 0.15698587127158556
+      },
+      "myevents": [
+        {
+          "label": "张屠夫",
+          "params": {
+            "gameId": "62EF0AF0-261D-7EC8-02F0-CA83721F5F6F"
+          }
+        }
+      ],
+      "npc": {
+        "avatar": "/static/roles/9c387c2883698b0a1cae31cb5d174df2.webp",
+        "scale": 0.6,
+        "offset": [
+          1,
+          0
+        ],
+        "feetOverlap": 60
+      },
+      "welcome": "佳蓝造梦局特约动作演员。暴躁武力派，刀法刚猛，擅长砍需求、砍KPI、砍一切阻碍下班之物。",
+      "monologues": [
+        "别催了，再催砍你的PPT！",
+        "能动手，我尽量不吵吵。",
+        "优化？优化你奶奶个腿！"
+      ]
+    },
+    "meta": {
+      "type": "character",
+      "subtype": "",
+      "mountTarget": "main",
+      "createdAt": 1782888427819,
+      "updatedAt": 1786840087779
+    }
+  },
+  {
+    "nodeId": "c1998",
+    "id": "D15E0068-7978-4990-0947-3568FBDBD6A8",
+    "assetId": "D15E0068-7978-4990-0947-3568FBDBD6A8",
+    "mountTarget": "main",
+    "attrs": {
+      "x": 2624,
+      "y": 2080,
+      "rotation": 0,
+      "scaleX": -0.2,
+      "scaleY": 0.2,
+      "alpha": 1,
+      "visible": true,
+      "filpX": true,
+      "filpY": false,
+      "flipX": true,
+      "flipY": false
+    },
+    "privateAttrs": {
+      "nickname": "江湖百晓生",
+      "showNickname": true,
+      "dataType": "asset",
+      "dataId": "D15E0068-7978-4990-0947-3568FBDBD6A8",
+      "in_list": false,
+      "icon": "/static/roles/2c5121f90e04602bfefdf682dae2a984.128.jpg",
+      "sceneDeployRatio": {
+        "x": 0.052083333333333336,
+        "y": 0.15698587127158556
+      },
+      "myevents": [
+        {
+          "label": "江湖百晓生",
+          "params": {
+            "gameId": "62EF0AF0-261D-7EC8-02F0-CA83721F5F6F"
+          }
+        }
+      ],
+      "npc": {
+        "avatar": "/static/roles/333c6747eb98ae6285e7637f46245caf.webp",
+        "scale": 0.6,
+        "offset": [
+          1,
+          0
+        ],
+        "feetOverlap": 60
+      },
+      "welcome": "江湖热搜榜主编。掌握海量门派小道消息，折扇一摇，废话也能变成武林头条。",
+      "monologues": [
+        "且听我细细道来，昨夜那张屠夫……",
+        "最新的江湖风云榜更新了！",
+        "想买头条吗？得加钱。"
+      ]
+    },
+    "meta": {
+      "type": "character",
+      "subtype": "",
+      "mountTarget": "main",
+      "createdAt": 1782888427819,
+      "updatedAt": 1786840088070
+    }
+  },
+  {
+    "nodeId": "c1993",
+    "id": "26C36621-19FA-8EFB-8BDC-130157CBF31D",
+    "assetId": "26C36621-19FA-8EFB-8BDC-130157CBF31D",
+    "mountTarget": "main",
+    "attrs": {
+      "x": 2880,
+      "y": 2048,
+      "rotation": 0,
+      "scaleX": 0.2,
+      "scaleY": 0.2,
+      "alpha": 1,
+      "visible": true,
+      "filpX": false,
+      "filpY": false,
+      "flipX": false,
+      "flipY": false
+    },
+    "privateAttrs": {
+      "nickname": "摸鱼小师妹",
+      "showNickname": true,
+      "dataType": "asset",
+      "dataId": "26C36621-19FA-8EFB-8BDC-130157CBF31D",
+      "in_list": false,
+      "icon": "/static/roles/2c5121f90e04602bfefdf682dae2a984.128.jpg",
+      "sceneDeployRatio": {
+        "x": 0.052083333333333336,
+        "y": 0.15698587127158556
+      },
+      "myevents": [
+        {
+          "label": "摸鱼小师妹",
+          "params": {
+            "gameId": "62EF0AF0-261D-7EC8-02F0-CA83721F5F6F"
+          }
+        }
+      ],
+      "npc": {
+        "avatar": "/static/roles/30b3c290aec8f177cb33fcfe0a248a81.webp",
+        "scale": 0.6,
+        "offset": [
+          1,
+          0
+        ],
+        "feetOverlap": 60
+      }
+    },
+    "meta": {
+      "type": "character",
+      "subtype": "",
+      "mountTarget": "main",
+      "createdAt": 1782888427819,
+      "updatedAt": 1786840088289
+    }
+  },
+  {
+    "nodeId": "c1999",
+    "id": "A52814CF-5673-0EE1-4A8A-E5BFB506BB09",
+    "assetId": "A52814CF-5673-0EE1-4A8A-E5BFB506BB09",
+    "mountTarget": "main",
+    "attrs": {
+      "x": 2304,
+      "y": 2176,
+      "rotation": 0,
+      "scaleX": -0.2,
+      "scaleY": 0.2,
+      "alpha": 1,
+      "visible": true,
+      "filpX": true,
+      "filpY": false,
+      "flipX": true,
+      "flipY": false
+    },
+    "privateAttrs": {
+      "nickname": "算账老板娘",
+      "showNickname": true,
+      "dataType": "asset",
+      "dataId": "A52814CF-5673-0EE1-4A8A-E5BFB506BB09",
+      "in_list": false,
+      "icon": "/static/roles/2c5121f90e04602bfefdf682dae2a984.128.jpg",
+      "sceneDeployRatio": {
+        "x": 0.052083333333333336,
+        "y": 0.15698587127158556
+      },
+      "myevents": [
+        {
+          "label": "算账老板娘",
+          "params": {
+            "gameId": "62EF0AF0-261D-7EC8-02F0-CA83721F5F6F"
+          }
+        }
+      ],
+      "npc": {
+        "avatar": "/static/roles/5f034c6a2ee17064d4a87e898f5e473e.webp",
+        "scale": 0.6,
+        "offset": [
+          1,
+          0
+        ],
+        "feetOverlap": 60
+      },
+      "welcome": "搞钱客栈主理人。金算盘常伴左右，专治各种白嫖行为，擅长把江湖恩怨精确折算成银两账单。",
+      "monologues": [
+        "没流量老娘可不给钱啊！",
+        "这桌椅打坏了，一共折合白银五百两。",
+        "算盘一响，黄金万两。"
+      ]
+    },
+    "meta": {
+      "type": "character",
+      "subtype": "",
+      "mountTarget": "main",
+      "createdAt": 1782888427819,
+      "updatedAt": 1786840088626
+    }
+  },
+  {
+    "nodeId": "c2042",
+    "id": "20565D43-CDAA-B698-7897-A97C80D264EF",
+    "assetId": "20565D43-CDAA-B698-7897-A97C80D264EF",
+    "mountTarget": "main",
+    "attrs": {
+      "x": 3136,
+      "y": 2144,
+      "rotation": 0,
+      "scaleX": 0.2,
+      "scaleY": 0.2,
+      "alpha": 1,
+      "visible": true,
+      "filpX": false,
+      "filpY": false,
+      "flipX": false,
+      "flipY": false
+    },
+    "privateAttrs": {
+      "nickname": "吃瓜圣女",
+      "showNickname": true,
+      "dataType": "asset",
+      "dataId": "20565D43-CDAA-B698-7897-A97C80D264EF",
+      "in_list": false,
+      "icon": "/static/roles/2c5121f90e04602bfefdf682dae2a984.128.jpg",
+      "sceneDeployRatio": {
+        "x": 0.052083333333333336,
+        "y": 0.15698587127158556
+      },
+      "myevents": [
+        {
+          "label": "吃瓜圣女",
+          "params": {
+            "gameId": "62EF0AF0-261D-7EC8-02F0-CA83721F5F6F"
+          }
+        }
+      ],
+      "npc": {
+        "avatar": "/static/roles/298624405697cd7fc7547bdded5fba9a.webp",
+        "scale": 0.6,
+        "offset": [
+          1,
+          0
+        ],
+        "feetOverlap": 60
+      },
+      "welcome": "江湖著名高冷仙子。极度反差萌，表面冰冷孤傲，实则是嗑瓜子、追CP、脑补八卦的狂魔。",
+      "monologues": [
+        "（嗑瓜子中）这两人绝对有猫腻。",
+        "别说话，让我脑补一下后面的剧情。",
+        "寒冰掌？其实我只是手凉。"
+      ]
+    },
+    "meta": {
+      "type": "character",
+      "subtype": "",
+      "mountTarget": "main",
+      "createdAt": 1782888427819,
+      "updatedAt": 1786840088931
+    }
+  },
+  {
+    "nodeId": "c2039",
+    "id": "C03A0FD6-B980-E0E7-D178-7E49F933138A",
+    "assetId": "C03A0FD6-B980-E0E7-D178-7E49F933138A",
+    "mountTarget": "main",
+    "attrs": {
+      "x": 3072,
+      "y": 1952,
+      "rotation": 0,
+      "scaleX": 0.2,
+      "scaleY": 0.2,
+      "alpha": 1,
+      "visible": true,
+      "filpX": false,
+      "filpY": false,
+      "flipX": false,
+      "flipY": false
+    },
+    "privateAttrs": {
+      "nickname": "扫地僧",
+      "showNickname": true,
+      "dataType": "asset",
+      "dataId": "C03A0FD6-B980-E0E7-D178-7E49F933138A",
+      "in_list": false,
+      "icon": "/static/roles/2c5121f90e04602bfefdf682dae2a984.128.jpg",
+      "sceneDeployRatio": {
+        "x": 0.052083333333333336,
+        "y": 0.15698587127158556
+      },
+      "myevents": [
+        {
+          "label": "扫地僧",
+          "params": {
+            "gameId": "62EF0AF0-261D-7EC8-02F0-CA83721F5F6F"
+          }
+        }
+      ],
+      "npc": {
+        "avatar": "/static/roles/88d0b7482306bb12e925f3745975af18.webp",
+        "scale": 0.6,
+        "offset": [
+          1,
+          0
+        ],
+        "feetOverlap": 60
+      },
+      "welcome": "天机阁底层架构神僧。看透一切逻辑闭环，一扫帚可扫清系统内存或扫出充值二维码。",
+      "monologues": [
+        "阿弥陀佛，自己降成光杆司令也是降本。",
+        "老衲这一扫帚，就是退潮斩。",
+        "听完这两首歌，老衲木鱼敲碎了。"
+      ]
+    },
+    "meta": {
+      "type": "character",
+      "subtype": "",
+      "mountTarget": "main",
+      "createdAt": 1782888427819,
+      "updatedAt": 1786840089239
+    }
+  }
+]

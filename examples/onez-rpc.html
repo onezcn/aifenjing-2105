@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head><meta charset="utf-8"><title>onez-server · onez.run RPC</title></head>
+<body>
+  <h1>onez.run RPC 示例</h1>
+  <p id="result">计算中...</p>
+
+  <!-- onez.run 里的函数体是服务端代码，渲染后被替换成 _post(fetch) 请求 -->
+  <script>
+    (async () => {
+      const r = await onez.run({ a: 3, b: 4 }, function (params) {
+        const sum = params.a + params.b;
+        const greeting = ctx.query.name ? '你好，' + ctx.query.name : '你好';
+        return { sum, greeting, time: Date.now() };
+      });
+      document.getElementById('result').textContent = JSON.stringify(r.data);
+    })();
+  </script>
+</body>
+</html>

@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head><meta charset="utf-8"><title>onez-server · script server</title></head>
+<body>
+  <h1>script server 示例</h1>
+
+  <!-- 服务端 JS 块：编辑器按 JS 高亮/校验，运行时整块替换为 echo() 输出 -->
+  <script server>
+    const players = ['玩家A', '玩家B', '玩家C'];
+    echo('<ul>');
+    players.forEach((p, i) => echo(`<li>${i + 1}. ${p} —— 来自服务端 JS</li>`));
+    echo('</ul>');
+  </script>
+
+  <!-- 普通客户端脚本：原样保留 -->
+  <script>
+    document.getElementById('info').textContent = '普通客户端脚本正常';
+  </script>
+  <p id="info"></p>
+</body>
+</html>
